@@ -20,7 +20,7 @@ description: Matthew Eichner, Ph.D. student in Statistics at UC Berkeley
   <h2>Recent Updates</h2>
   <ul>
     <li><strong>[Spring 2027]</strong> Graduate Student Instructor (GSI) for Time Series (STAT 153/248) at UC Berkeley.</li>
-    <li><strong>[August 2026]</strong> Named a UC Berkeley Diversity and Community Fellow, assigned to the Mathematics and Physical Sciences Division.</li>
+    <li><strong>[August 2026]</strong> Named a UC Berkeley Diversity and Community Fellow, assigned to the Mathematical &amp; Physical Sciences Division.</li>
     <li><strong>[August 2026]</strong> Began my Ph.D. at UC Berkeley.</li>
   </ul>
 </article>
