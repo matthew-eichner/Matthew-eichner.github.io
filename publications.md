@@ -21,6 +21,11 @@ permalink: /publications/
 ## Presentations
 
 <div class="entry">
+  <h3>Reduced Endpoint Numerator Integer Sequences</h3>
+  <p class="entry-meta">Senior Thesis Presentation · Pomona College · April 2026</p>
+</div>
+
+<div class="entry">
   <h3>Rock–Paper–Scissors Population Dynamics</h3>
   <p class="entry-meta">NITMB MathBio Convergence Conference · Chicago, IL · 2025</p>
 </div>
