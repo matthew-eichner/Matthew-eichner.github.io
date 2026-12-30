@@ -37,6 +37,7 @@ permalink: /cv/
   <ul>
     <li>Defined and proved the existence of an infinite integer sequence derived from the Cantor set endpoints; published to OEIS (<a href="https://oeis.org/A390119">A390119</a>).</li>
     <li>Extended the analysis to secondary sequences and to alternative Cantor set constructions.</li>
+    <li>Presented the thesis, “Reduced Endpoint Numerator Integer Sequences,” in April 2026.</li>
   </ul>
 </div>
 
@@ -57,6 +58,13 @@ permalink: /cv/
     <li>Completed training in R, biostatistics, and reproducible research.</li>
     <li>Presented a mentored NIH-funded project on dimension reduction and clustering.</li>
   </ul>
+</div>
+
+## Teaching Experience
+
+<div class="entry">
+  <h3>Graduate Student Instructor: Time Series (STAT 153/248)</h3>
+  <p class="entry-meta">UC Berkeley Dept. of Statistics · Berkeley, CA · Spring 2027</p>
 </div>
 
 ## Projects
