@@ -6,8 +6,10 @@ permalink: /outreach/
 
 I care about making mathematics and statistics welcoming and accessible, and about building safer campus communities.
 
+I am currently a Diversity and Community Fellow at UC Berkeley, where I am developing a comprehensive, integrated platform to help graduate students in the Mathematics and Physical Sciences (MPS) Division build strong mentor networks and lasting relationships with their advisors.
+
 <div class="entry">
-  <h3>Graduate Community and Diversity Fellow</h3>
+  <h3>Diversity and Community Fellow</h3>
   <p class="entry-meta">UC Berkeley · Mathematics and Physical Sciences Division · Aug. 2026 – Present</p>
 </div>
 
