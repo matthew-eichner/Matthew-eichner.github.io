@@ -10,7 +10,7 @@ description: Matthew Eichner, Ph.D. student in Statistics at UC Berkeley
       <h1>Matthew Eichner</h1>
 
       <p>
-        I am a first-year Ph.D. student in Statistics at UC Berkeley. Before Berkeley, I studied
+        I am a first-year Ph.D. student in Statistics at UC Berkeley. Previously, I studied
         mathematics at Pomona College. My academic interests lie broadly in statistical methods for the
         biological and environmental sciences, with a particular focus on spatio-temporal and
         hierarchical models.
