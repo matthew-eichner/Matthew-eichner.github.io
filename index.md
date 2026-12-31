@@ -23,4 +23,11 @@ description: Matthew Eichner, Ph.D. student in Statistics at UC Berkeley
     <li><strong>[August 2026]</strong> Named a UC Berkeley Diversity and Community Fellow, assigned to the Mathematical &amp; Physical Sciences Division.</li>
     <li><strong>[August 2026]</strong> Began my Ph.D. at UC Berkeley.</li>
   </ul>
+
+  <figure class="epigraph">
+    <blockquote cite="https://www.poetryfoundation.org/poems/42724/meditation-on-statistical-method">
+      <p>Plato, despair!<br>We prove by norms<br>How numbers bear<br>Empiric forms…</p>
+    </blockquote>
+    <figcaption>J. V. Cunningham, <a href="https://www.poetryfoundation.org/poems/42724/meditation-on-statistical-method">“Meditation on Statistical Method”</a></figcaption>
+  </figure>
 </article>

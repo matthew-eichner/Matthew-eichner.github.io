@@ -169,6 +169,26 @@ h3 {
   font-style: italic;
 }
 
+/* Epigraph */
+.epigraph {
+  margin: 48px 0 16px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.epigraph blockquote {
+  margin: 0;
+  font-style: italic;
+}
+
+.epigraph p {
+  margin: 0 0 8px;
+}
+
+.epigraph figcaption {
+  font-size: 0.9rem;
+}
+
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--border);
