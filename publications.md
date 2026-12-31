@@ -4,10 +4,6 @@ title: Publications
 permalink: /publications/
 ---
 
-## Papers
-
-<p class="placeholder">Papers will be listed here as they become available.</p>
-
 ## Other Contributions
 
 <div class="entry">
