@@ -55,7 +55,7 @@ permalink: /cv/
   <h3>Lead Developer: RampDB 2</h3>
   <p class="entry-meta">Columbia University Mailman School of Public Health · New York, NY · July 2024 – May 2025</p>
   <ul>
-    <li>Worked with Dr. Wenpin Hou to develop a public database of predicted DNA methylation, with an R Shiny interface.</li>
+    <li>Mentored by Dr. Wenpin Hou in developing a public database of predicted DNA methylation, with an R Shiny interface.</li>
     <li>Analyzed bulk, single-cell, and spatial RNA-seq data using PCA and UMAP.</li>
   </ul>
 </div>
@@ -65,7 +65,7 @@ permalink: /cv/
   <p class="entry-meta">Columbia University Mailman School of Public Health · New York, NY · May 2024 – July 2024</p>
   <ul>
     <li>Completed training in R, biostatistics, and reproducible research.</li>
-    <li>Worked with Dr. Wenpin Hou on an NIH-funded project on dimension reduction and clustering, and presented the results.</li>
+    <li>Mentored by Dr. Wenpin Hou on an NIH-funded project on dimension reduction and clustering, and presented the results.</li>
   </ul>
 </div>
 
