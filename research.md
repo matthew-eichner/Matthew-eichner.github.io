@@ -4,7 +4,7 @@ title: Research
 permalink: /research/
 ---
 
-My research interests are in high-dimensional statistics, with applications in the physical sciences. So far my work has been in number theory, dynamical systems, and mathematical biology.
+My research interests are in statistical methods for the biological and environmental sciences, particularly spatio-temporal and hierarchical models. So far my work has been in number theory, dynamical systems, and mathematical biology.
 
 <div class="entry">
   <h3>Integer Sequences from the Cantor Set</h3>
