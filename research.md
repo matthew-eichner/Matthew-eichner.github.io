@@ -19,7 +19,13 @@ My research interests are in high-dimensional statistics, with applications in t
 </div>
 
 <div class="entry">
+  <h3>RampDB 2: Predicted DNA Methylation Database</h3>
+  <p class="entry-meta">Lead Developer · Columbia University Mailman School of Public Health · Worked with Dr. Wenpin Hou · July 2024 – May 2025</p>
+  <p>Began building a public, interactive database of predicted DNA methylation, using PCA and UMAP to analyze bulk, single-cell, and spatial RNA-seq data and R Shiny for the interface.</p>
+</div>
+
+<div class="entry">
   <h3>Dimension Reduction in Biomedical Data</h3>
-  <p class="entry-meta">Summer Institute in Biostatistics &amp; Data Science · Columbia University · Summer 2024</p>
+  <p class="entry-meta">Summer Institute in Biostatistics &amp; Data Science · Columbia University · Worked with Dr. Wenpin Hou · Summer 2024</p>
   <p>Used dimension reduction and clustering to find structure in high-dimensional biomedical datasets.</p>
 </div>

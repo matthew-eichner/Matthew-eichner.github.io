@@ -52,11 +52,20 @@ permalink: /cv/
 </div>
 
 <div class="entry">
+  <h3>Lead Developer: RampDB 2</h3>
+  <p class="entry-meta">Columbia University Mailman School of Public Health · New York, NY · July 2024 – May 2025</p>
+  <ul>
+    <li>Worked with Dr. Wenpin Hou to develop a public database of predicted DNA methylation, with an R Shiny interface.</li>
+    <li>Analyzed bulk, single-cell, and spatial RNA-seq data using PCA and UMAP.</li>
+  </ul>
+</div>
+
+<div class="entry">
   <h3>Participant: Summer Institute in Biostatistics &amp; Data Science</h3>
   <p class="entry-meta">Columbia University Mailman School of Public Health · New York, NY · May 2024 – July 2024</p>
   <ul>
     <li>Completed training in R, biostatistics, and reproducible research.</li>
-    <li>Presented a mentored NIH-funded project on dimension reduction and clustering.</li>
+    <li>Worked with Dr. Wenpin Hou on an NIH-funded project on dimension reduction and clustering, and presented the results.</li>
   </ul>
 </div>
 
@@ -65,16 +74,6 @@ permalink: /cv/
 <div class="entry">
   <h3>Graduate Student Instructor: Time Series (STAT 153/248)</h3>
   <p class="entry-meta">UC Berkeley Dept. of Statistics · Berkeley, CA · Spring 2027</p>
-</div>
-
-## Projects
-
-<div class="entry">
-  <h3>RampDB 2 · Lead Developer</h3>
-  <p class="entry-meta">Columbia University Mailman School of Public Health · New York, NY · July 2024 – May 2025</p>
-  <ul>
-    <li>Developed a public database of predicted DNA methylation, with an R Shiny interface. See the <a href="{{ '/projects/' | relative_url }}">Projects</a> page.</li>
-  </ul>
 </div>
 
 ## Leadership Experience
