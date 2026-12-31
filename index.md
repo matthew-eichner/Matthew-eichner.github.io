@@ -5,15 +5,7 @@ description: Matthew Eichner, Ph.D. student in Statistics at UC Berkeley
 ---
 <article class="page">
   <div class="intro">
-    <div class="intro-side">
-      <img class="headshot" src="{{ '/assets/images/headshot.jpg' | relative_url }}" alt="Headshot of Matthew Eichner" width="180" height="180">
-      <figure class="epigraph">
-        <blockquote cite="https://www.poetryfoundation.org/poems/42724/meditation-on-statistical-method">
-          <p>Error is boundless.<br>Nor hope nor doubt,<br>Though both be groundless,<br>Will average out.</p>
-        </blockquote>
-        <figcaption>J. V. Cunningham, <a href="https://www.poetryfoundation.org/poems/42724/meditation-on-statistical-method">“Meditation on Statistical Method”</a></figcaption>
-      </figure>
-    </div>
+    <img class="headshot" src="{{ '/assets/images/headshot.jpg' | relative_url }}" alt="Headshot of Matthew Eichner" width="180" height="180">
     <div>
       <h1>Matthew Eichner</h1>
 
@@ -24,6 +16,13 @@ description: Matthew Eichner, Ph.D. student in Statistics at UC Berkeley
       </p>
     </div>
   </div>
+
+  <figure class="epigraph">
+    <blockquote cite="https://www.poetryfoundation.org/poems/42724/meditation-on-statistical-method">
+      <p>Error is boundless.<br>Nor hope nor doubt,<br>Though both be groundless,<br>Will average out.</p>
+    </blockquote>
+    <figcaption>J. V. Cunningham, <a href="https://www.poetryfoundation.org/poems/42724/meditation-on-statistical-method">“Meditation on Statistical Method”</a></figcaption>
+  </figure>
 
   <h2>Recent Updates</h2>
   <ul>

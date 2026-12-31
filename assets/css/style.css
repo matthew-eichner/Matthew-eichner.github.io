@@ -123,13 +123,8 @@ h3 {
   gap: 28px;
 }
 
-.intro-side {
-  flex-shrink: 0;
-  width: 180px;
-  text-align: center;
-}
-
 .headshot {
+  flex-shrink: 0;
   width: 180px;
   height: 180px;
   border-radius: 50%;
@@ -142,10 +137,6 @@ h3 {
     flex-direction: column;
     align-items: center;
     text-align: center;
-  }
-
-  .intro-side {
-    width: auto;
   }
 
   .headshot {
@@ -180,8 +171,8 @@ h3 {
 
 /* Epigraph */
 .epigraph {
-  margin: 16px 0 0;
-  font-size: 0.9rem;
+  margin: 28px 0 0;
+  text-align: center;
   color: var(--muted);
 }
 
@@ -192,12 +183,10 @@ h3 {
 
 .epigraph p {
   margin: 0 0 8px;
-  font-size: 0.85rem;
-  white-space: nowrap;
 }
 
 .epigraph figcaption {
-  font-size: 0.8rem;
+  font-size: 0.9rem;
 }
 
 /* Footer */
