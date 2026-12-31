@@ -17,17 +17,17 @@ description: Matthew Eichner, Ph.D. student in Statistics at UC Berkeley
     </div>
   </div>
 
-  <figure class="epigraph">
-    <blockquote cite="https://www.poetryfoundation.org/poems/42724/meditation-on-statistical-method">
-      <p>Error is boundless.<br>Nor hope nor doubt,<br>Though both be groundless,<br>Will average out.</p>
-    </blockquote>
-    <figcaption>J. V. Cunningham, <a href="https://www.poetryfoundation.org/poems/42724/meditation-on-statistical-method">“Meditation on Statistical Method”</a></figcaption>
-  </figure>
-
   <h2>Recent Updates</h2>
   <ul>
     <li><strong>[Spring 2027]</strong> Graduate Student Instructor (GSI) for Time Series (STAT 153/248) at UC Berkeley.</li>
     <li><strong>[August 2026]</strong> Named a UC Berkeley Diversity and Community Fellow, assigned to the Mathematical &amp; Physical Sciences Division.</li>
     <li><strong>[August 2026]</strong> Began my Ph.D. at UC Berkeley.</li>
   </ul>
+
+  <figure class="epigraph">
+    <blockquote cite="https://www.poetryfoundation.org/poems/42724/meditation-on-statistical-method">
+      <p>Error is boundless.<br>Nor hope nor doubt,<br>Though both be groundless,<br>Will average out.</p>
+    </blockquote>
+    <figcaption>J. V. Cunningham, <a href="https://www.poetryfoundation.org/poems/42724/meditation-on-statistical-method">“Meditation on Statistical Method”</a></figcaption>
+  </figure>
 </article>

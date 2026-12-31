@@ -2,6 +2,7 @@
   --bg: #ffffff;
   --text: #1f2328;
   --muted: #59636e;
+  --epigraph: #6e7781;
   --accent: #0f4c81;
   --border: #d8dee4;
   --max-width: 760px;
@@ -12,6 +13,7 @@
     --bg: #0d1117;
     --text: #e6edf3;
     --muted: #9198a1;
+    --epigraph: #c3cad2;
     --accent: #7cb7ff;
     --border: #30363d;
   }
@@ -21,6 +23,7 @@
   --bg: #0d1117;
   --text: #e6edf3;
   --muted: #9198a1;
+  --epigraph: #c3cad2;
   --accent: #7cb7ff;
   --border: #30363d;
 }
@@ -171,9 +174,18 @@ h3 {
 
 /* Epigraph */
 .epigraph {
-  margin: 28px 0 0;
+  margin: 72px 0 56px;
   text-align: center;
-  color: var(--muted);
+  color: var(--epigraph);
+}
+
+/* Short centered rule that sets the epigraph apart from the section above */
+.epigraph::before {
+  content: "";
+  display: block;
+  width: 64px;
+  margin: 0 auto 32px;
+  border-top: 1px solid var(--epigraph);
 }
 
 .epigraph blockquote {
