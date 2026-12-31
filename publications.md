@@ -4,7 +4,7 @@ title: Publications
 permalink: /publications/
 ---
 
-## Other Contributions
+## Integer Sequences
 
 <div class="entry">
   <h3>OEIS A390119</h3>
