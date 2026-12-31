@@ -6,7 +6,7 @@ description: Matthew Eichner, Ph.D. student in Statistics at UC Berkeley
 <article class="page">
   <div class="intro">
     <img class="headshot" src="{{ '/assets/images/headshot.jpg' | relative_url }}" alt="Headshot of Matthew Eichner" width="180" height="180">
-    <div>
+    <div class="intro-text">
       <h1>Matthew Eichner</h1>
 
       <p>
@@ -18,10 +18,17 @@ description: Matthew Eichner, Ph.D. student in Statistics at UC Berkeley
       <p>
         Outside of statistics, I'm interested in pedagogy and educational philosophy, the natural
         sciences (birds!), and literature. This website is intended to be a home for both my academic
-        work and some less academic writing along the way. Previously, I studied mathematics at Pomona
-        College.
+        work and some less academic writing along the way.
       </p>
+
+      <p>Previously, I studied mathematics at Pomona College.</p>
     </div>
+    <figure class="epigraph">
+      <blockquote cite="https://www.poetryfoundation.org/poems/42724/meditation-on-statistical-method">
+        <p>Error is boundless.<br>Nor hope nor doubt,<br>Though both be groundless,<br>Will average out.</p>
+      </blockquote>
+      <figcaption>J. V. Cunningham, <a href="https://www.poetryfoundation.org/poems/42724/meditation-on-statistical-method">“Meditation on Statistical Method”</a></figcaption>
+    </figure>
   </div>
 
   <h2>Recent Updates</h2>
@@ -30,11 +37,4 @@ description: Matthew Eichner, Ph.D. student in Statistics at UC Berkeley
     <li><strong>[August 2026]</strong> Named a UC Berkeley Diversity and Community Fellow, assigned to the Mathematical &amp; Physical Sciences Division.</li>
     <li><strong>[August 2026]</strong> Began my Ph.D. at UC Berkeley.</li>
   </ul>
-
-  <figure class="epigraph">
-    <blockquote cite="https://www.poetryfoundation.org/poems/42724/meditation-on-statistical-method">
-      <p>Error is boundless.<br>Nor hope nor doubt,<br>Though both be groundless,<br>Will average out.</p>
-    </blockquote>
-    <figcaption>J. V. Cunningham, <a href="https://www.poetryfoundation.org/poems/42724/meditation-on-statistical-method">“Meditation on Statistical Method”</a></figcaption>
-  </figure>
 </article>

@@ -121,13 +121,19 @@ h3 {
 
 /* Home intro with headshot */
 .intro {
-  display: flex;
-  align-items: flex-start;
-  gap: 28px;
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  grid-template-rows: auto 1fr;
+  column-gap: 28px;
+}
+
+/* The bio sits beside both the photo and the epigraph below it */
+.intro-text {
+  grid-column: 2;
+  grid-row: 1 / span 2;
 }
 
 .headshot {
-  flex-shrink: 0;
   width: 180px;
   height: 180px;
   border-radius: 50%;
@@ -137,9 +143,16 @@ h3 {
 
 @media (max-width: 560px) {
   .intro {
-    flex-direction: column;
-    align-items: center;
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+    justify-items: center;
+    row-gap: 20px;
     text-align: center;
+  }
+
+  .intro-text {
+    grid-column: 1;
+    grid-row: auto;
   }
 
   .headshot {
@@ -174,18 +187,12 @@ h3 {
 
 /* Epigraph */
 .epigraph {
-  margin: 72px 0 56px;
+  margin: 18px 0 0;
   text-align: center;
   color: var(--epigraph);
-}
-
-/* Short centered rule that sets the epigraph apart from the section above */
-.epigraph::before {
-  content: "";
-  display: block;
-  width: 64px;
-  margin: 0 auto 32px;
-  border-top: 1px solid var(--epigraph);
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  font-weight: 300;
+  line-height: 1.55;
 }
 
 .epigraph blockquote {
@@ -195,10 +202,12 @@ h3 {
 
 .epigraph p {
   margin: 0 0 8px;
+  font-size: 0.88rem;
+  white-space: nowrap;
 }
 
 .epigraph figcaption {
-  font-size: 0.9rem;
+  font-size: 0.74rem;
 }
 
 /* Footer */
