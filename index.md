@@ -10,9 +10,16 @@ description: Matthew Eichner, Ph.D. student in Statistics at UC Berkeley
       <h1>Matthew Eichner</h1>
 
       <p>
-        I am a first-year Ph.D. student in Statistics at UC Berkeley. I am generally interested in
-        high-dimensional statistics with applications in the physical sciences. Previously, I completed
-        my B.A. in Mathematics at Pomona College.
+        I am a first-year Ph.D. student in Statistics at UC Berkeley. Before Berkeley, I studied
+        mathematics at Pomona College. My academic interests lie broadly in statistical methods for the
+        biological and environmental sciences, with a particular focus on spatio-temporal and
+        hierarchical models.
+      </p>
+
+      <p>
+        Outside of statistics, I'm interested in pedagogy and educational philosophy, the natural
+        sciences (birds!), and literature. This website is intended to be a home for both my academic
+        work and some less academic writing along the way.
       </p>
     </div>
   </div>
